@@ -1,0 +1,25 @@
+{
+  "name": "meting-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Workers port of metowolf/Meting-API",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "wrangler deploy --dry-run --outdir dist",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "cf-typegen": "wrangler types"
+  },
+  "dependencies": {
+    "hono": "^4.11.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260101.0",
+    "@meting/core": "^1.6.2",
+    "@types/node": "^24.19.5",
+    "typescript": "^5.9.0",
+    "wrangler": "^4.173.1"
+  }
+}
